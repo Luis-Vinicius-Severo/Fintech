@@ -1,12 +1,12 @@
 import React from 'react';
-import Dateinput from './Dateinput';
+import Dateinput from './DateInput';
 
 const DateRange = () => {
   const [inicio, setInicio] = React.useState('');
   const [final, setFinal] = React.useState('');
 
   return (
-    <form onSubmit={(e) => e.preventDefault()}>
+    <form className="box flex" onSubmit={(e) => e.preventDefault()}>
       <Dateinput
         label="Inicio"
         value={inicio}
