@@ -13,6 +13,9 @@ const Header = () => {
     } else if (location.pathname === '/vendas') {
       setTitle('vendas');
       document.title = 'Fintech | Vendas';
+    } else if (location.pathname === '/configuracoes') {
+      setTitle('configurações');
+      document.title = 'Fintech | Configurações';
     }
   }, [location]);
 

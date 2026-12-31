@@ -35,7 +35,7 @@ const Sidenav = () => {
           <span>
             <img src={configuracoes} alt="" />
           </span>
-          <a>configuracoes</a>
+          <NavLink to="/configuracoes">Configurações</NavLink>        
         </li>
         <li>
           <span>
