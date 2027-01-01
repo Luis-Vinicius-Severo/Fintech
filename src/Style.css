@@ -188,3 +188,62 @@ ul {
     justify-self: start;
   }
 }
+
+/* Configurações */
+
+.configuracoes .campo {
+  display: grid;
+  gap: var(--gap-s);
+}
+
+.configuracoes select,
+.configuracoes .campo input {
+  padding: var(--gap-s);
+  border: 1px solid var(--color-2);
+  border-radius: var(--gap-s);
+  background: var(--color-4);
+  color: var(--color-2);
+  font: inherit;
+}
+
+.configuracoes .opcao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-s);
+}
+
+.configuracoes input[type='checkbox'] {
+  accent-color: var(--color-2);
+}
+
+.configuracoes .acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--gap-s);
+  flex-wrap: wrap;
+}
+
+.configuracoes .acoes button {
+  padding: var(--gap-s) var(--gap);
+  border: 1px solid var(--color-2);
+  border-radius: var(--gap-s);
+  background: var(--color-3);
+  color: var(--color-2);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.configuracoes .acoes .salvar {
+  background: var(--color-2);
+  color: var(--color-5);
+}
+
+.configuracoes .acoes button:hover {
+  background: var(--color-1);
+  color: var(--color-5);
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
